@@ -39,7 +39,7 @@ class LoginVC: UIViewController, UITextFieldDelegate {
     @IBAction func submitBtn_Tapped(_ sender: Any) {
         guard let mobile = mobileNumTF.text, !mobile.isEmpty else {
             showAlert(title: "FOODIE", message: "Please enter mobile number")
-            return
+            return 
         }
         
         if mobile.count != 10 {
